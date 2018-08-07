@@ -1,8 +1,6 @@
-Welcome to the rdss-par wiki!
+This is the wiki for a fork of the JISC rdss-par repository for testing with Archivematica.
 
-This is a fork of rdss-par for testing with Archivematica.
-
-An example of how to install rdss-par and run  tests:
+An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 Archivematica PAR Core TODOs:
