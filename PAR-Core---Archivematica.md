@@ -20,7 +20,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 # Issues
 1. Beyond the JSON lint tests, how comprehensive are the other tests? They appear to be stub tests? They are all stuffed into [one file](https://github.com/artefactual-labs/rdss-par/blob/master/testing/test_main.py) at the moment, should they be split into one file per test?
-2. @id values are resolving to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
+2. @id values are pointing to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
 
 
 
