@@ -15,7 +15,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 ## Testing Archivematica-PAR-Core
 ``base url: http://parcore.dev.archivematica.org:62080``
-``username: test
+``username: test``
 ``api_key: test``
 
 ``{{ base_url  }}/api/beta/par/fileFormats?username={{ username  }}&api_key={{ api_key  }}&limit=100``
