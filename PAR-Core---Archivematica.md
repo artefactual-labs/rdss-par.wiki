@@ -19,7 +19,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 ``{{ base_url  }}/api/beta/par/fileFormats?username={{ username  }}&api_key={{ api_key  }}&limit=100``
 
 # Issues
-1. Beyond the JSON lint tests, how comprehensive are the other tests? They appear to be stub tests? They are all stuffed into one file at the moment, should they be split into one file per test?
+1. Beyond the JSON lint tests, how comprehensive are the other tests? They appear to be stub tests? They are all stuffed into [one file](https://github.com/artefactual-labs/rdss-par/blob/master/testing/test_main.py) at the moment, should they be split into one file per test?
 2. @id values are resolving to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
 
 
