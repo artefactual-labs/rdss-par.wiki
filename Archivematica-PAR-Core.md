@@ -14,10 +14,6 @@ An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 ## Testing Archivematica-PAR-Core
-``base url: http://parcore.dev.archivematica.org:62080``
-``username: test``
-``api_key: test``
-
 ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
 
 # Issues
