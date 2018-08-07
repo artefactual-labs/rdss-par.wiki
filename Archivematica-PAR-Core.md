@@ -8,7 +8,7 @@ _echoing Preservica's list as per JohnT_
 * Create a client app in Python to go to a master registry, get all changes since a given date, apply these changes to a slave registry (Preservica will create a Java app to do same).
 * The following will not completed but could do for September: Immediate actionable update of a preservation action using CWL targeting migration first then characterisation / validation
 
-# Tests
+# Testing rdss-par
 
 An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
