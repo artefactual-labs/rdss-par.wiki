@@ -1,6 +1,6 @@
 This is the fork of the JISC rdss-par repository for testing with Archivematica.
 
-# Archivematica PAR Core TODOs:
+# Archivematica PAR Core TODOs (echoing Preservica's list as per JohnT):
 
 * Complete the work for the following entities: File Format, Preservation Action Type, Preservation Action,  Tools,  Properties,  Business Rules
 * All entities to have - A documented Data model;   API endpoints for LIST (with filters), POST, GET, PUT;    API documented in Swagger
@@ -11,4 +11,10 @@ This is the fork of the JISC rdss-par repository for testing with Archivematica.
 
 An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
+
+# Issues
+1. Beyond JSON linting, how comprehensive are the current tests? They appear to be stub tests? They are all stuffed into one file the moment, should they be split into one file per test?
+2. 
+
+
 
