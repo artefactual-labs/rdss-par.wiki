@@ -1,4 +1,4 @@
-This is the wiki for a fork of the JISC rdss-par repository for testing with Archivematica.
+This is the fork of the JISC rdss-par repository for testing with Archivematica.
 
 An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
