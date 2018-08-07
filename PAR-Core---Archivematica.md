@@ -1,6 +1,7 @@
 This is the fork of the JISC rdss-par repository for testing with Archivematica.
 
-# Archivematica PAR Core TODOs (echoing Preservica's list as per JohnT):
+# Archivematica PAR Core TODOs:
+_echoing Preservica's list as per JohnT_
 
 * Complete the work for the following entities: File Format, Preservation Action Type, Preservation Action,  Tools,  Properties,  Business Rules
 * All entities to have - A documented Data model;   API endpoints for LIST (with filters), POST, GET, PUT;    API documented in Swagger
