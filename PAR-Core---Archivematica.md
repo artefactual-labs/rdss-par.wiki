@@ -13,6 +13,11 @@ _echoing Preservica's list as per JohnT_
 An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
+## Testing Archivematica-PAR-Core
+``
+base url: http://parcore.dev.archivematica.org:62080
+{{ base_url  }}/api/beta/par/fileFormats?username={{ username  }}&api_key={{ api_key  }}&limit=100``
+
 # Issues
 1. Beyond the JSON lint tests, how comprehensive are the other tests? They appear to be stub tests? They are all stuffed into one file at the moment, should they be split into one file per test?
 2. @id values are resolving to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
