@@ -14,8 +14,8 @@ An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 # Issues
-1. Beyond JSON linting, how comprehensive are the current tests? They appear to be stub tests? They are all stuffed into one file at the moment, should they be split into one file per test?
-2. 
+1. Beyond the JSON lint tests, how comprehensive are the other tests? They appear to be stub tests? They are all stuffed into one file at the moment, should they be split into one file per test?
+2. @id values are resolving to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
 
 
 
