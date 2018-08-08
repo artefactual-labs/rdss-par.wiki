@@ -1,15 +1,18 @@
 This is the fork of the JISC rdss-par repository for testing with Archivematica.
 
-## Testing rdss-par
+# Testing rdss-par
 
 An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
-## Testing Archivematica PAR Core API
-* Testing server running at: ``http://parcore.dev.archivematica.org:62080``
-* It is using HudMol's PAR API fork of Archivematica: [https://github.com/hudmol/archivematica/tree/par-api](https://github.com/hudmol/archivematica/tree/par-api) 
+# Testing Archivematica PAR Core API
+* HudMol's PAR API fork of Archivematica: [https://github.com/hudmol/archivematica/tree/par-api](https://github.com/hudmol/archivematica/tree/par-api) 
 * Most recent commits: [https://github.com/hudmol/archivematica/commits/par-api](https://github.com/hudmol/archivematica/commits/par-api)
+* Running on test server at: ``http://parcore.dev.archivematica.org:62080``
 * Sample request ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
+
+## Currently supported PAR API commands
+
 
 
 
