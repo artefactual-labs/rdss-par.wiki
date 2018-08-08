@@ -1,5 +1,5 @@
 ### Format
-**Format**: User-friendly description of format. Collects multiple related FormatVersions to one conceptual version. Eg. GIF, Word file
+**Format**: User-friendly description of a format. The one conceptual version that breaks down into multiple related FormatVersions. Eg. GIF, Word file, MPG. 
 * uuid 
 * description: Common name of format
 * group 
@@ -10,7 +10,7 @@
 * description 
 * slug 
 
-**FormatVersion**: the actual Format that a tool identifies. 
+**FormatVersion**: the actual Format that a tool identifies. Indicates whether it is suitable for preservation and/or access.
 * uuid
 * format
 * version
@@ -20,8 +20,8 @@
 * preservation_format 
 * slug
 
-
 ### Rule
+
 ### Purpose
 ### Command
 IDCommand: Command to run an IDToolConfig and parse the output. IDCommand runs 'script' (which runs an IDTool with a specific IDToolConfig) and parses the output.
