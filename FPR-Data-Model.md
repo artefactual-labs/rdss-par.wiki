@@ -21,7 +21,12 @@
 * slug
 
 ### Rule
-
+IDRule: Mapping between an IDCommand output and a FormatVersion. Define what command should be run against objects of a particular format for a particular preservation purpose.
+* uuid = 
+* command 'the related command'
+* format = the related format. 
+* command_output = Output from IDToolConfig.command to match on that gives the format
+    
 ### Purpose
 ### Command
 IDCommand: Command to run an IDToolConfig and parse the output. IDCommand runs 'script' (which runs an IDTool with a specific IDToolConfig) and parses the output.
