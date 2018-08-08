@@ -12,7 +12,10 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * Running on test server at: ``http://parcore.dev.archivematica.org:62080``
 * Sample request ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
 
+## Currently supported Archivematica PAR API paths:
 
+## Archivematica PAR API mapping to FPR data model:
+ 
 
 
 
