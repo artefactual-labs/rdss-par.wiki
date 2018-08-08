@@ -15,25 +15,24 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 
 
-# Archivematica PAR Core TODOs:
-_echoing Preservica's list as per JohnT_
-
-* Complete the work for the following entities: File Format, Preservation Action Type, Preservation Action,  Tools,  Properties,  Business Rules
-* All entities to have - A documented Data model;   API endpoints for LIST (with filters), POST, GET, PUT;    API documented in Swagger
-* Create a client app in Python to go to a master registry, get all changes since a given date, apply these changes to a slave registry (Preservica will create a Java app to do same).
-* The following will not completed but could do for September: Immediate actionable update of a preservation action using CWL targeting migration first then characterisation / validation
 
 
 
 
 
-# Issues
+
+# Questions & Issues
 * Beyond the JSON lint tests, The other JISC PAR Core tests are all stuffed into [one file](https://github.com/artefactual-labs/rdss-par/blob/master/testing/test_main.py)
 * is Archivematica PAR Core expected to be able to run the same tests?
 * Get File Format by Type (e.g. Audio) is not supported in the spec. What/where is comprehensive list of use cases supported in PAR Core? 
 * @id values are pointing to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
 
+## Preservica's PAR API (pre iPres) TODO list as per JohnT
 
+* Complete the work for the following entities: File Format, Preservation Action Type, Preservation Action,  Tools,  Properties,  Business Rules
+* All entities to have - A documented Data model;   API endpoints for LIST (with filters), POST, GET, PUT;    API documented in Swagger
+* Create a client app in Java to go to a master registry, get all changes since a given date, apply these changes to a slave registry.
+* The following will not completed but could do for September: Immediate actionable update of a preservation action using CWL targeting migration first then characterisation / validation
 
 
 
