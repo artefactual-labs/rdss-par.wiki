@@ -17,7 +17,8 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
 
 # Issues
-* Beyond the JSON lint tests, how comprehensive are the other JISC PAR Core tests? They appear to be stub tests? They are all stuffed into [one file](https://github.com/artefactual-labs/rdss-par/blob/master/testing/test_main.py) at the moment, should they be split into one file per test?
+* Beyond the JSON lint tests, how comprehensive are the other JISC PAR Core tests? They appear to be stub tests? 
+** They are all stuffed into [one file](https://github.com/artefactual-labs/rdss-par/blob/master/testing/test_main.py) at the moment, is Archivematica PAR Core expected to be able to run the same tests?
 * @id values are pointing to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
 * Get File Format by Type (e.g. Audio) is not supported in the spec. What/where is comprehensive list of use cases supported in PAR Core? 
 
