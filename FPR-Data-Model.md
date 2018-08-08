@@ -24,4 +24,12 @@
 ### Rule
 ### Purpose
 ### Command
+IDCommand: Command to run an IDToolConfig and parse the output. IDCommand runs 'script' (which runs an IDTool with a specific IDToolConfig) and parses the output.
+* uuid 
+* description = "Name to identify script"
+* config = CHOICES: 'PUID','MIME type', 'File extension'
+* script "Script to be executed."
+* script_type = CHOICES: Bash script, Python script', Command line, 'as_is' ('No shebang needed')
+* tool 'the related tool'
+
 ### Tool
