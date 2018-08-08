@@ -1,6 +1,7 @@
 This is the fork of the JISC rdss-par repository for testing with Archivematica.
 
 # Testing rdss-par
+RDSS-PAR API paths: [https://github.com/JiscRDSS/rdss-par/blob/master/api/par-api.yaml](https://github.com/JiscRDSS/rdss-par/blob/master/api/par-api.yaml)
 
 An example of how to install rdss-par and run its tests:
 https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
@@ -11,7 +12,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * Running on test server at: ``http://parcore.dev.archivematica.org:62080``
 * Sample request ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
 
-## Currently supported PAR API commands
+
 
 
 
