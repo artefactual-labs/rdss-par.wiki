@@ -14,33 +14,6 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 ## Archivematica FPR data model
 The PAR Core API will read and write data to Archivematica's Format Policy Registry. This is its current data model.
-### Format
-**Format**: User-friendly description of format. Collects multiple related FormatVersions to one conceptual version. Eg. GIF, Word file
-*     uuid 
-*     description: Common name of format
-*     group 
-*     slug 
-
-**FormatGroup**: Group/classification for formats.  Eg. image, video, audio.
-*     uuid 
-*     description 
-*     slug 
-
-**FormatVersion**: the actual Format that a tool identifies. 
-*     uuid
-*     format
-*     version
-*     pronom_id
-*     description: 'Formal name to go in the METS file.'
-*     access_format 
-*     preservation_format 
-*     slug
-
-
-### Rule
-### Purpose
-### Command
-### Tool
 
 ## Archivematica PAR API mapping to FPR data model:
 
