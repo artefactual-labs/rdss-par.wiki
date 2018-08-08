@@ -12,12 +12,16 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * Running on test server at: ``http://parcore.dev.archivematica.org:62080``
 * Sample request ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
 
-## Archivematica FPR data model
-The PAR Core API will read and write data to Archivematica's Format Policy Registry. This is its [current data model](https://github.com/artefactual-labs/rdss-par/wiki/FPR-Data-Model).
-
-## Archivematica PAR API mapping to FPR data model:
 
 ## Currently supported Archivematica PAR API paths:
+
+https://github.com/hudmol/archivematica/blob/c1ffc8ab3563c4570982ccc2a53fb0f69fdc7bed/src/dashboard/src/components/api/views.py#L797
+
+## Archivematica PAR API mapping to FPR data model:
+The PAR Core API will read and write data to Archivematica's Format Policy Registry. This how the current implemenation of the PAR API map to these fields. See
+
+
+
 
 
 
