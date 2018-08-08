@@ -1,5 +1,19 @@
 This is the fork of the JISC rdss-par repository for testing with Archivematica.
 
+## Testing rdss-par
+
+An example of how to install rdss-par and run its tests:
+https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
+
+## Testing Archivematica PAR Core API
+* Testing server running at: ``http://parcore.dev.archivematica.org:62080``
+* It is using HudMol's PAR API fork of Archivematica: [https://github.com/hudmol/archivematica/tree/par-api](https://github.com/hudmol/archivematica/tree/par-api) 
+* Sample request ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
+
+
+
+
+
 # Archivematica PAR Core TODOs:
 _echoing Preservica's list as per JohnT_
 
@@ -8,13 +22,9 @@ _echoing Preservica's list as per JohnT_
 * Create a client app in Python to go to a master registry, get all changes since a given date, apply these changes to a slave registry (Preservica will create a Java app to do same).
 * The following will not completed but could do for September: Immediate actionable update of a preservation action using CWL targeting migration first then characterisation / validation
 
-## Testing rdss-par
 
-An example of how to install rdss-par and run its tests:
-https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
-## Testing Archivematica-PAR-Core
-``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
+
 
 # Issues
 * Beyond the JSON lint tests, The other JISC PAR Core tests are all stuffed into [one file](https://github.com/artefactual-labs/rdss-par/blob/master/testing/test_main.py)
