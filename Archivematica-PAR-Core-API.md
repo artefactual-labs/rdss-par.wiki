@@ -15,11 +15,11 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 ## Currently supported Archivematica PAR API paths:
 
 ## Archivematica PAR API mapping to FPR data model:
-###Format
-###Rule
-###Purpose
-###Command
-###Tool
+### Format
+### Rule
+### Purpose
+### Command
+### Tool
 
  
 
