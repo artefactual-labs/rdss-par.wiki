@@ -14,13 +14,12 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 
 ## Currently supported Archivematica PAR API paths:
-* GET an fpr.FormatVersion by pronom_id and return it as a PAR format object
-** [http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test)
-* POST a PAR format object to create an fpr.FormatVersion ... and possibly an fpr.Format and fpr.FormatGroup
-* GET a list of fpr.FormatVersions as PAR format objects
-* PUT a PAR tool object to update an fpr.FPTool
-* GET an fpr.tool by uuid and return it as a PAR tool object
-* POST a PAR tool object to create an fpr.FPTool
+# GET an fpr.FormatVersion by pronom_id and return it as a PAR format object
+# POST a PAR format object to create an fpr.FormatVersion ... and possibly an fpr.Format and fpr.FormatGroup
+# GET a list of fpr.FormatVersions as PAR format objects
+# PUT a PAR tool object to update an fpr.FPTool
+# GET an fpr.tool by uuid and return it as a PAR tool object
+# POST a PAR tool object to create an fpr.FPTool
 * GET a list of fpr.FPTools as PAR tool objects
 * GET a list of distinct fpr.FPRule.purpose values as PAR preservation_action_type objects
 * PUT a PAR preservation_action object to update an fpr.FPRule
