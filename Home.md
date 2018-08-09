@@ -17,7 +17,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * GET an fpr.FormatVersion by pronom_id and return it as a PAR format object ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test))
 * POST a PAR format object to create an fpr.FormatVersion ... and possibly an fpr.Format and fpr.FormatGroup (_Insomnia test successful_)
 * GET a list of fpr.FormatVersions as PAR format objects ([test - with 'modified after' filter'](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&modifiedAfter=2010-01-01))
-* PUT a PAR tool object to update an fpr.FPTool
+* PUT a PAR tool object to update an fpr.FPTool (_Insomnia test NOT successful_)
 * GET an fpr.tool by uuid and return it as a PAR tool object ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/tools/fcc4e6d7-d956-40e9-af92-0e544895eb1f?username=test&api_key=test))
 * POST a PAR tool object to create an fpr.FPTool (_Insomnia test successful_)
 * GET a list of fpr.FPTools as PAR tool objects ([test - with 'offset' and 'limit' filters](http://parcore.dev.archivematica.org:62080/api/beta/par/tools?username=test&api_key=test&offset=10&limit=10))
