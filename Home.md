@@ -41,10 +41,6 @@ This how the current Archivematica implementation of the PAR API map to these fi
 | PAR preservation action type objects | fpr.FPRule.purpose |
 
 
-# Questions & Issues
-* Get File Format by Type (e.g. Audio) is not supported in the spec. What/where is comprehensive list of use cases supported in PAR Core? 
-* Archivematica FPR has more complex File Format structure than PAR (File Format, Version, & Group). Need to resolve this mapping. 
-
 ## Preservica's PAR API (pre iPres) TODO list as per JohnT
 
 * Complete the work for the following entities: File Format, Preservation Action Type, Preservation Action,  Tools,  Properties,  Business Rules
