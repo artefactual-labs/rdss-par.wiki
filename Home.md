@@ -36,16 +36,10 @@ This how the current Archivematica implementation of the PAR API map to these fi
 | PAR  | Archivematica FPR |
 | ------------- | ------------- |
 | PAR format object | fpr.FormatVersion |
+| PAR tool object | fpr.FPTool |
+| PAR preservation_action_type objects | fpr.FPRule.purpose |
 
-
-(http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test))
-* POST a PAR format object to create an fpr.FormatVersion ... and possibly an fpr.Format and fpr.FormatGroup (_Insomnia test successful_)
-* GET a list of fpr.FormatVersions as PAR format objects ([test - with 'modified after' filter'](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&modifiedAfter=2010-01-01))
-* PUT a PAR tool object to update an fpr.FPTool (_Insomnia test NOT successful_)
-* GET an fpr.tool by uuid and return it as a PAR tool object ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/tools/fcc4e6d7-d956-40e9-af92-0e544895eb1f?username=test&api_key=test))
-* POST a PAR tool object to create an fpr.FPTool (_Insomnia test successful_)
-* GET a list of fpr.FPTools as PAR tool objects ([test - with 'offset' and 'limit' filters](http://parcore.dev.archivematica.org:62080/api/beta/par/tools?username=test&api_key=test&offset=10&limit=10))
-* GET a list of distinct fpr.FPRule.purpose values as PAR preservation_action_type objects ([test - using a hard-coded list](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_action_types?username=test&api_key=test))
+(http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_action_types?username=test&api_key=test))
 * GET a list of fpr.FPRules as PAR preservation_action objects ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_actions?username=test&api_key=test&offset=10&limit=10))
 * GET an fpr.FPRule as a PAR preservation_action object ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_actions/111bec2e-e387-4ab9-8e95-86ce7af6adbc?username=test&api_key=test))
 * PUT a PAR preservation_action object to update an fpr.FPRule (_Insomnia test successful but code is NOOP_)
