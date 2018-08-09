@@ -31,7 +31,12 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 ## Archivematica PAR API mapping to FPR data model:
 The PAR Core API will read and write data to Archivematica's Format Policy Registry. See [https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py](https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py)
 
-This how the current implementation of the PAR API map to these fields ((mapping table here))
+This how the current implementation of the PAR API map to these fields
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 
