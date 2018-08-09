@@ -37,8 +37,8 @@ This how the current Archivematica implementation of the PAR API map to these fi
 | ------------- | ------------- |
 | PAR format object | fpr.FormatVersion |
 | PAR tool object | fpr.FPTool |
-| PAR preservation_action_type objects | fpr.FPRule.purpose |
-| PAR preservation_action object | fpr.FPRule |
+| PAR preservation action object | fpr.FPRule |
+| PAR preservation action type objects | fpr.FPRule.purpose |
 
 
 # Questions & Issues
