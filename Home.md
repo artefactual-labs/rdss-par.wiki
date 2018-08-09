@@ -14,7 +14,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 
 ## Currently supported Archivematica PAR API paths:
-* GET an fpr.FormatVersion by pronom_id and return it as a PAR format object
+* GET an fpr.FormatVersion by pronom_id and return it as a PAR format object ([code](https://github.com/hudmol/archivematica/blob/c1ffc8ab3563c4570982ccc2a53fb0f69fdc7bed/src/dashboard/src/components/api/views.py#L798))
 * POST a PAR format object to create an fpr.FormatVersion ... and possibly an fpr.Format and fpr.FormatGroup
 * GET a list of fpr.FormatVersions as PAR format objects
 * PUT a PAR tool object to update an fpr.FPTool
