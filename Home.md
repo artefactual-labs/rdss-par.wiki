@@ -14,11 +14,20 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 
 ## Currently supported Archivematica PAR API paths:
-
-
-* GET an fpr.FormatVersion by pronom_id and return it as a PAR format object [http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test)
+* GET an fpr.FormatVersion by pronom_id and return it as a PAR format object
+** [http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test)
 * POST a PAR format object to create an fpr.FormatVersion ... and possibly an fpr.Format and fpr.FormatGroup
-[https://github.com/hudmol/archivematica/blob/c1ffc8ab3563c4570982ccc2a53fb0f69fdc7bed/src/dashboard/src/components/api/views.py#L816](https://github.com/hudmol/archivematica/blob/c1ffc8ab3563c4570982ccc2a53fb0f69fdc7bed/src/dashboard/src/components/api/views.py#L816)
+* GET a list of fpr.FormatVersions as PAR format objects
+* PUT a PAR tool object to update an fpr.FPTool
+* GET an fpr.tool by uuid and return it as a PAR tool object
+* POST a PAR tool object to create an fpr.FPTool
+* GET a list of fpr.FPTools as PAR tool objects
+* GET a list of distinct fpr.FPRule.purpose values as PAR preservation_action_type objects
+* PUT a PAR preservation_action object to update an fpr.FPRule
+* GET an fpr.FPRule as a PAR preservation_action object
+
+
+
 
 ## Archivematica PAR API mapping to FPR data model:
 The PAR Core API will read and write data to Archivematica's Format Policy Registry. See [https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py](https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py)
