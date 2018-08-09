@@ -10,12 +10,11 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * HudMol's PAR API fork of Archivematica: [https://github.com/hudmol/archivematica/tree/par-api](https://github.com/hudmol/archivematica/tree/par-api) 
 * Most recent commits: [https://github.com/hudmol/archivematica/commits/par-api](https://github.com/hudmol/archivematica/commits/par-api)
 * Running on test server at: ``http://parcore.dev.archivematica.org:62080``
-* Sample request ``http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats?username=test&api_key=test&limit=10``
-
 
 ## Currently supported Archivematica PAR API paths:
-((create list from code comments found here:))
-https://github.com/hudmol/archivematica/blob/c1ffc8ab3563c4570982ccc2a53fb0f69fdc7bed/src/dashboard/src/components/api/views.py#L797
+see https://github.com/hudmol/archivematica/blob/c1ffc8ab3563c4570982ccc2a53fb0f69fdc7bed/src/dashboard/src/components/api/views.py#L797
+
+* GET an fpr.FormatVersion by pronom_id and return it as a PAR format object [http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test)
 
 ## Archivematica PAR API mapping to FPR data model:
 The PAR Core API will read and write data to Archivematica's Format Policy Registry. See [https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py](https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py)
