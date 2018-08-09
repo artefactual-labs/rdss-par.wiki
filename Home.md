@@ -22,9 +22,9 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * POST a PAR tool object to create an fpr.FPTool
 * GET a list of fpr.FPTools as PAR tool objects ([test - with 'offset' and 'limit' filters](http://parcore.dev.archivematica.org:62080/api/beta/par/tools?username=test&api_key=test&offset=10&limit=10))
 * GET a list of distinct fpr.FPRule.purpose values as PAR preservation_action_type objects ([test - using a hard-coded list](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_action_types?username=test&api_key=test))
+* GET a list of fpr.FPRules as PAR preservation_action objects ([test](http://parcore.dev.archivematica.org:62080//api/beta/par/preservation_actions?username=test&api_key=test&offset=10&limit=10))
+* GET an fpr.FPRule as a PAR preservation_action object ([test
 * PUT a PAR preservation_action object to update an fpr.FPRule
-* GET an fpr.FPRule as a PAR preservation_action object
-
 
 
 
