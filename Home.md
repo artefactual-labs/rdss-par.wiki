@@ -41,10 +41,8 @@ This how the current implementation of the PAR API map to these fields ((mapping
 
 
 # Questions & Issues
-* Beyond the JSON lint tests, The other JISC PAR Core tests are all stuffed into [one file](https://github.com/artefactual-labs/rdss-par/blob/master/testing/test_main.py)
-* is Archivematica PAR Core expected to be able to run the same tests?
 * Get File Format by Type (e.g. Audio) is not supported in the spec. What/where is comprehensive list of use cases supported in PAR Core? 
-* @id values are pointing to non-existent addresses ``$id": "http://www.parcore.org/schema/par-property.json/#``
+* Archivematica FPR has more complex File Format structure than PAR (File Format, Version, & Group). Need to resolve this mapping. 
 
 ## Preservica's PAR API (pre iPres) TODO list as per JohnT
 
