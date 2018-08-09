@@ -18,6 +18,9 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 * GET an fpr.FormatVersion by pronom_id and return it as a PAR format object [http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test](http://parcore.dev.archivematica.org:62080/api/beta/par/fileFormats/fmt/30?username=test&api_key=test)
 
+### Not working
+* POST a PAR format object to create an fpr.FormatVersion ... and possibly an fpr.Format and fpr.FormatGroup
+
 ## Archivematica PAR API mapping to FPR data model:
 The PAR Core API will read and write data to Archivematica's Format Policy Registry. See [https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py](https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py)
 
