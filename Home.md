@@ -31,37 +31,14 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 ## Archivematica PAR API mapping to FPR data model:
 The PAR Core API will read and write data to Archivematica's Format Policy Registry. See [https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py](https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py)
 
-This how the current Archivematica implementation of the PAR API map to these fields
+This how the current Archivematica implementation of the PAR API map to these fields:
 
 | PAR  | Archivematica FPR |
 | ------------- | ------------- |
 | PAR format object | fpr.FormatVersion |
 | PAR tool object | fpr.FPTool |
 | PAR preservation_action_type objects | fpr.FPRule.purpose |
-
-(http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_action_types?username=test&api_key=test))
-* GET a list of fpr.FPRules as PAR preservation_action objects ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_actions?username=test&api_key=test&offset=10&limit=10))
-* GET an fpr.FPRule as a PAR preservation_action object ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_actions/111bec2e-e387-4ab9-8e95-86ce7af6adbc?username=test&api_key=test))
-* PUT a PAR preservation_action object to update an fpr.FPRule (_Insomnia test successful but code is NOOP_)
-
-
-
-
-|  | Content Cell  |
-| Content Cell  | Content Cell  |
-
-
-
-
-
-
-
-
-
-
-
-
-
+| PAR preservation_action object | fpr.FPRule |
 
 
 # Questions & Issues
