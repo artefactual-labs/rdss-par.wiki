@@ -40,6 +40,10 @@ This how the current Archivematica implementation of the PAR API map to these fi
 | PAR preservation action object | fpr.FPRule |
 | PAR preservation action type objects | fpr.FPRule.purpose |
 
+## New use cases
+
+* Institution X develops better parameters to use for characterization process using a known tool. Archivematica sys admin creates a new FPR Command and Rule for this tool via its PAR API.
+* Institution X develops new characterization method for an existing file format which previously had no associated tools. Archivematica sys admin creates a new tool and associated command and rules via FPR's PAR API.
 
 
 
