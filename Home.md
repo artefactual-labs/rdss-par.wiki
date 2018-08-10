@@ -53,11 +53,11 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 PAR preservation-action | Archivematica FPR command or rule | 
 | ------------- | ------------- |
-| id {guid} |  |
-| Description |  |
-| Type |  |
-| Tool |  |
-| Tool Version |  |
+| id.guid |  |
+| description |  |
+| type.label |  |
+| tool.toolName |  |
+| tool.toolVersion |  |
 | Example |  |
 | Constraints |  |
 | Inputs |  |
