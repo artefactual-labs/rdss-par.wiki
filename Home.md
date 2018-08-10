@@ -56,7 +56,7 @@ PAR preservation-action | Archivematica FPR command or rule |
 | id.guid |  |
 | description |  |
 | type.label |  |
-| tool.toolName |  |
+| tool.toolName | {match to existing tool using Tool plus Tool Version} |
 | tool.toolVersion |  |
 | Example |  |
 | Constraints |  |
