@@ -51,17 +51,17 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 * Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance.
 
-PAR preservation-action | Archivematica FPR command or rule | 
-| ------------- | ------------- |
-| id.guid |  |
-| description |  |
-| type.label |  |
-| tool.toolName | {match to existing tool using Tool plus Tool Version} |
-| tool.toolVersion |  |
-| Example |  |
-| Constraints |  |
-| Inputs |  |
-| Outputs |  |
+PAR preservation-action | Archivematica FPR command or rule | Note |
+| ------------- | ------------- ||
+| id.guid | command->id ||
+| description | command->description ||
+| type.label | need a lookup table to map PAR type.label to FPR command->command_usage enumeration | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L356-L365 |
+| tool.toolName | find uuid of existing FPTool using tool.toolName plus too.toolVersion} | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L344 |
+| tool.toolVersion |  ||
+| Example |  ||
+| Constraints |  ||
+| Inputs |  ||
+| Outputs |  ||
 
 
 
