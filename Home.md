@@ -40,7 +40,7 @@ This how the current Archivematica implementation of the PAR API map to these fi
 | PAR preservation action object | fpr.FPRule |
 | PAR preservation action type objects | fpr.FPRule.purpose |
 
-# Use case 1
+## Use case 1
 
 * User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions._
 
