@@ -31,11 +31,11 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 
 For an example of what this export might look like, see this PAR preservation-action json file: [https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json](https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json) 
 
-* User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system using its PAR API. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab. 
+* User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system using its PAR API. Each PAR entry (i.e. the list of lines in the diagram below) is stored in her installation as JSON files on disk. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab. 
 
 ![Preservation Action Wireframe](https://drive.google.com/file/d/1vOi9AaDvhLzEed-Ydqbi5TaIqAt3Uq-s/?export=download)
 
-* Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance.
+* Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping:
 
 | PAR preservation-action | Archivematica FPR command | Note |
 | ------------- | ------------- | -------------|
