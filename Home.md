@@ -47,7 +47,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 * User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system using its PAR API. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab. 
 
-![Preservation Action View Wireframe](https://drive.google.com/drive/u/2/folders/1Y0UNXGW-WHFXftG-PbxTXAXKXUVwVYSj)
+![Preservation Action View Wireframe](https://drive.google.com/open?id=1S-I4IRqnnFDwfQ7EGTCGkSV6ZWdWAzpO)
 
 * Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance.
 
