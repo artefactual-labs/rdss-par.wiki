@@ -26,21 +26,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * GET an fpr.FPRule as a PAR preservation_action object ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_actions/111bec2e-e387-4ab9-8e95-86ce7af6adbc?username=test&api_key=test))
 * PUT a PAR preservation_action object to update an fpr.FPRule (_Insomnia test successful but code is NOOP_)
 
-
-
-## Archivematica PAR API mapping to FPR data model:
-The PAR Core API will read and write data to Archivematica's Format Policy Registry. See [https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py](https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py)
-
-This how the current Archivematica implementation of the PAR API map to these fields:
-
-| PAR  | Archivematica FPR |
-| ------------- | ------------- |
-| PAR format object | fpr.FormatVersion |
-| PAR tool object | fpr.FPTool |
-| PAR preservation action object | fpr.FPRule |
-| PAR preservation action type objects | fpr.FPRule.purpose |
-
-## Extract Metadata use case
+## UP NEXT: Implement Prototype of this "Extract Metadata use case"
 * User Bob at Modern Institution is responsible for preserving AV content.  Modern Institution has decided to adopt ebucore as the metadata standard for its AV holdings.  Bob discovers that a recent update to the MediaInfo tool allows him to extract metadata about AV files in EBUCore XML format. He introduces this change into his Preservation System and exports this information as a Preservation Action expressed in PAR Schema.
 
 For an example of what this export might look like, see this PAR preservation-action json file: [https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json](https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json) 
@@ -68,7 +54,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 | constraints.allowedFormats.id.name | fprule->format | |
 
 
-## Use case drafts
+## More use case drafts
 
 * User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions. It is a standard-compliant description independent from any one preservation system_
 
@@ -83,7 +69,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 ***
 
-## Preservica's PAR API (pre iPres) TODO list as per JohnT
+## FYI: Preservica's PAR API (pre iPres) TODO list as per JohnT
 
 * Complete the work for the following entities: File Format, Preservation Action Type, Preservation Action,  Tools,  Properties,  Business Rules
 * All entities to have - A documented Data model;   API endpoints for LIST (with filters), POST, GET, PUT;    API documented in Swagger
