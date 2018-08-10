@@ -45,6 +45,8 @@ This how the current Archivematica implementation of the PAR API map to these fi
 * User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab. 
 * Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance.
 
+See this PAR preservation-action json file: [https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json](https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json) 
+
 ## Use case drafts
 
 * User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions. It is a standard-compliant description independent from any one preservation system_
