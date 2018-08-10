@@ -43,7 +43,7 @@ This how the current Archivematica implementation of the PAR API map to these fi
 ## Extract Metadata use case
 * User Bob at Modern Institution discovers that a recent update to the MediaInfo tool allows him to extract metadata about AV files in EBUCore XML format. He introduces this change into his Preservation System and publishes information about it as a Preservation Action expressed in PAR Schema.
 * User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab. 
-* Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance. 
+* Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance.
 
 ## Use case drafts
 
