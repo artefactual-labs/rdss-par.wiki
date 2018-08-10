@@ -27,7 +27,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * PUT a PAR preservation_action object to update an fpr.FPRule (_Insomnia test successful but code is NOOP_)
 
 ## UP NEXT: Implement Prototype of this "Extract Metadata use case"
-* User Bob at Modern Institution is responsible for preserving AV content.  Modern Institution has decided to adopt ebucore as the metadata standard for its AV holdings.  Bob discovers that a recent update to the MediaInfo tool allows him to extract metadata about AV files in EBUCore XML format. He introduces this change into his Preservation System and exports this information as a Preservation Action expressed in PAR Schema.
+* User Bob at Modern Institution is responsible for preserving AV content.  Modern Institution has decided to adopt EBUcore as the metadata standard for its AV holdings.  Bob discovers that a recent update to the MediaInfo tool allows him to extract metadata about AV files in EBUCore XML format. He introduces this change into his Preservation System and exports this information as a Preservation Action expressed in PAR Schema.
 
 For an example of what this export might look like, see this PAR preservation-action json file: [https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json](https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json) 
 
