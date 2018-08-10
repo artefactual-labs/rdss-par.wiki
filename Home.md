@@ -35,7 +35,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 ![Preservation Action Wireframe](https://drive.google.com/file/d/1vOi9AaDvhLzEed-Ydqbi5TaIqAt3Uq-s/?export=download)
 
-* Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping:
+* Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Metadata Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping:
 
 | PAR preservation-action | Archivematica FPR command | Note |
 | ------------- | ------------- | -------------|
