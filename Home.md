@@ -40,17 +40,18 @@ This how the current Archivematica implementation of the PAR API map to these fi
 | PAR preservation action object | fpr.FPRule |
 | PAR preservation action type objects | fpr.FPRule.purpose |
 
-## Use case 1
+## Extract Metadata use case
+* User Bob at Modern Institution discovers that a recent update to the MediaInfo tool allows him to extract metadata about AV files in EBUCore XML format. He introduces this change into his Preservation System and publishes information about it as a Preservation Action expressed in PAR Schema.
+* User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab. 
+* Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance. 
+
+## Use case drafts
 
 * User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions. It is a standard-compliant description independent from any one preservation system_
 
 * User B at Institution Y is able to import the new preservation action information into their Preservation System Z (e.g. Archivematica) and read the information without it being tied to preservation system specific language. It is a standard-compliant description independent from any one preservation system. The user doesn't have to read JSON and is able to view the preservation action details in the context of the preservation system they are already familiar with (e.g. FPR for Archivematica users).
 
 * User B at Institution Y is able to implement new Preservation Action in their live preservation system (e.g. updated Command and Rule in Archivematica FPR for an existing Tool).
-
- 
-## Use case 2
-
 
 * Institution X develops new characterization method for an existing file format which previously had no associated tools. Archivematica sys admin creates a new tool and associated command and rules via FPR's PAR API.
 
