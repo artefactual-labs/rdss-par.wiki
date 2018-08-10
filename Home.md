@@ -63,9 +63,9 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 | PAR preservation-action | Archivematica FPR Rule | Note |
 | ------------- | ------------- | ------------- |
+| id.guid | fprule->command | |
 | type.label | need a lookup table to map PAR type.label to fprule->purpose | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L302 |
 | constraints.allowedFormats.id.name | fprule->format ||
-| 
 
 
 ## Use case drafts
