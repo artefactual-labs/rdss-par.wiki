@@ -42,7 +42,7 @@ This how the current Archivematica implementation of the PAR API map to these fi
 
 ## Use case 1
 
-* User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions._
+* User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions. It is a standard-compliant description independent from any one preservation system_
 
 * User B at Institution Y is able to import the new preservation action information into their Preservation System Z (e.g. Archivematica) and read the information without it being tied to preservation system specific language.
 
