@@ -51,18 +51,21 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 * Alice decides that this new capability is something she wants to implement so she enables it and it becomes an active 'Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance.
 
-PAR preservation-action | Archivematica FPR command or rule | Note |
-| ------------- | ------------- ||
+| PAR preservation-action | Archivematica FPR command | Note |
+| ------------- | ------------- | -------------|
 | id.guid | command->id ||
 | description | command->description ||
 | type.label | need a lookup table to map PAR type.label to FPR command->command_usage enumeration | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L356-L365 |
 | tool.toolName | find uuid of existing FPTool using tool.toolName plus too.toolVersion} | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L344 |
 | tool.toolVersion |  ||
-| Example |  ||
-| Constraints |  ||
-| Inputs |  ||
-| Outputs |  ||
+| example | command->command | user will need to edit this to make it actually work https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L346 |
+|  | command->script_type | user will need to select from a drop down matching this: https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L347-L353|
 
+| PAR preservation-action | Archivematica FPR Rule | Note |
+| ------------- | ------------- | ------------- |
+| type.label | need a lookup table to map PAR type.label to fprule->purpose | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L302 |
+| constraints.allowedFormats.id.name | fprule->format ||
+| 
 
 
 ## Use case drafts
