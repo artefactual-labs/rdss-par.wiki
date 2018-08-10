@@ -54,6 +54,8 @@ For an example of what this export might look like, see this PAR preservation-ac
 | constraints.allowedFormats.id.name | fprule->format | |
 
 
+***
+
 ## More use case drafts
 
 * User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions. It is a standard-compliant description independent from any one preservation system_
