@@ -67,7 +67,11 @@ For an example of what this export might look like, see this PAR preservation-ac
 * Institution X develops new characterization method for an existing file format which previously had no associated tools. Archivematica sys admin creates a new tool and associated command and rules via FPR's PAR API.
 
 
+* When “commandline” is used in the PAR ‘Example’ field, then the FPR ‘Script Type’ value can be set to "Command line”
 
+* When the keyword ‘inputFile’ is used in the PAR ‘Example’ field, then replace it with the default Archivematica keyword “%fileFullName%” in the Command field.
+
+* When the PAR preservation action is “metadata extraction” (as it is in the first use case), then both the FPR Command “Command Usage” and the FPR Rule “Purpose” fields can be pre-populated with “Characterization” value.
 
 ***
 
