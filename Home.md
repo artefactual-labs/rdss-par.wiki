@@ -33,7 +33,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 * User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system using its PAR API. Each PAR entry (i.e. the list of lines in the diagram below) is stored in her installation as JSON files on disk. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab. 
 
-[[https://github.com/artefactual-labs/rdss-par/raw/06cc0628d3487d5468b04fa914bc0580298d6b3d/Preservation%20Action%20wireframe.png|alt=Preservation Action Wireframe]]
+[[https://raw.githubusercontent.com/artefactual-labs/rdss-par/master/wireframes/PreservationAction.png]]
 
 * Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Metadata Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping, without affecting any existing FPR Commands or FPR Rules.
 
@@ -63,6 +63,8 @@ https://github.com/artefactual-labs/rdss-par/blob/business-rule-use-case-1/examp
 * User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system using its PAR API. Each PAR entry (i.e. each Business Rule and Preservation Action) is stored in her installation as JSON files on disk. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab.
 
 For an example of what the GUI in Archivematica might look like, see the image below:
+
+[[https://raw.githubusercontent.com/artefactual-labs/rdss-par/master/wireframes/BusinessRule.png]]
 
 * Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies.  
 
