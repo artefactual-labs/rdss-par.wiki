@@ -83,13 +83,6 @@ Converting this preservation action to her FPR did not affect any of those (e.g.
 
 * Institution X develops new characterization method for an existing file format which previously had no associated tools. Archivematica sys admin creates a new tool and associated command and rules via FPR's PAR API.
 
-
-* When “commandline” is used in the PAR ‘Example’ field, then the FPR ‘Script Type’ value can be set to "Command line”
-
-* When the keyword ‘inputFile’ is used in the PAR ‘Example’ field, then replace it with the default Archivematica keyword “%fileFullName%” in the Command field.
-
-* When the PAR preservation action is “metadata extraction” (as it is in the first use case), then both the FPR Command “Command Usage” and the FPR Rule “Purpose” fields can be pre-populated with “Characterization” value.
-
 ***
 
 ## FYI: Preservica's PAR API (pre iPres) TODO list as per JohnT
@@ -98,6 +91,18 @@ Converting this preservation action to her FPR did not affect any of those (e.g.
 * All entities to have - A documented Data model;   API endpoints for LIST (with filters), POST, GET, PUT;    API documented in Swagger
 * Create a client app in Java to go to a master registry, get all changes since a given date, apply these changes to a slave registry.
 * The following will not completed but could do for September: Immediate actionable update of a preservation action using CWL targeting migration first then characterisation / validation
+
+## Left to implement in Archivematica
+
+* Need to be able to export preservation action types (show mapping of 'characterize' in archivemmatica to 'metadata extraction' in PAR
+* update par preservation action schema to refer to LOC preservation event types (not premis 3 event types)
+* need to implement properties in am rest api, and in wireframes
+* need to work out a way to incorporate parameters into a preservation action. example of mediainfo3.json - need to show that the --output parameter can be called with XML or EBUCore and how that affects the raw output
+* follow up with hudmol on first preservation action wireframe, corrections:
+1. When “commandline” is used in the PAR ‘Example’ field, then the FPR ‘Script Type’ value can be set to "Command line”
+2. When the keyword ‘inputFile’ is used in the PAR ‘Example’ field, then replace it with the default Archivematica keyword “%fileFullName%” in the Command field.
+3. When the PAR preservation action is “metadata extraction” (as it is in the first use case), then both the FPR Command “Command Usage” and the FPR Rule “Purpose” fields can be pre-populated with “Characterization” value.
+
 
 
 
