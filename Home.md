@@ -35,7 +35,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 [[https://github.com/artefactual-labs/rdss-par/raw/06cc0628d3487d5468b04fa914bc0580298d6b3d/Preservation%20Action%20wireframe.png|alt=Preservation Action Wireframe]]
 
-* Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Metadata Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping:
+* Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Metadata Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping, without affecting any existing FPR Commands or FPR Rules.
 
 | PAR preservation-action | Archivematica FPR command | Note |
 | ------------- | ------------- | -------------|
@@ -53,8 +53,6 @@ For an example of what this export might look like, see this PAR preservation-ac
 | type.label | need a lookup table to map PAR type.label to fprule->purpose | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L302 |
 | constraints.allowedFormats.id.name | fprule->format | |
 
-* Alice had existing FPR rules for Quicktime videos in her Archivematica instance. Converting this preservation action to her FPR did not affect any of those (e.g. disable existing rules). This is done instead using a PAR Business Rule.
-
 ## Business Rule Use Case
 
 * Post-Modern Institution is deploying a preservation system for the first time, and has not yet established their own Preservation Policies or Rules.  User Bob at Modern Institution has exported his institution's policies as PAR entities (Business Rules, Preservation Actions, Tools, etc), to share with other institutions.  User Alice at Post-Modern Institution has obtained a copy of this set as json files.
@@ -66,6 +64,9 @@ https://github.com/artefactual-labs/rdss-par/blob/business-rule-use-case-1/examp
 
 For an example of what the GUI in Archivematica might look like, see the image below:
 
+* Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies.  
+
+Converting this preservation action to her FPR did not affect any of those (e.g. disable existing rules). This is done instead using a PAR Business Rule.
 
 ***
 
