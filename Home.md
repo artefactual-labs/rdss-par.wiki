@@ -53,6 +53,8 @@ For an example of what this export might look like, see this PAR preservation-ac
 | type.label | need a lookup table to map PAR type.label to fprule->purpose | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L302 |
 | constraints.allowedFormats.id.name | fprule->format | |
 
+* Alice had existing FPR rules for Quicktime videos in her Archivematica instance. Converting this preservation action to her FPR did not affect any of those (e.g. disable existing rules). This is done instead using a PAR Business Rule.
+
 ## Business Rule Use Case
 
 * Post-Modern Institution is deploying a preservation system for the first time, and has not yet established their own Preservation Policies or Rules.  User Bob at Modern Institution has exported his institution's policies as PAR entities (Business Rules, Preservation Actions, Tools, etc), to share with other institutions.  User Alice at Post-Modern Institution has obtained a copy of this set as json files.
