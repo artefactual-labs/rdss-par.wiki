@@ -26,7 +26,7 @@ https://asciinema.org/a/f5bwj1hEjlaXIhqTwqIek5jE7
 * GET an fpr.FPRule as a PAR preservation_action object ([test](http://parcore.dev.archivematica.org:62080/api/beta/par/preservation_actions/111bec2e-e387-4ab9-8e95-86ce7af6adbc?username=test&api_key=test))
 * PUT a PAR preservation_action object to update an fpr.FPRule (_Insomnia test successful but code is NOOP_)
 
-## UP NEXT: Implement Prototype of this "Extract Metadata use case"
+## Extract Metadata use case
 * User Bob at Modern Institution is responsible for preserving AV content.  Modern Institution has decided to adopt EBUcore as the metadata standard for its AV holdings.  Bob discovers that a recent update to the MediaInfo tool allows him to extract metadata about AV files in EBUCore XML format. He introduces this change into his Preservation System and exports this information as a Preservation Action expressed in PAR Schema.
 
 For an example of what this export might look like, see this PAR preservation-action json file: [https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json](https://github.com/artefactual-labs/rdss-par/blob/am-characterize-1/examples/preservationAction/mediainfo3.json) 
@@ -53,8 +53,19 @@ For an example of what this export might look like, see this PAR preservation-ac
 | type.label | need a lookup table to map PAR type.label to fprule->purpose | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L302 |
 | constraints.allowedFormats.id.name | fprule->format | |
 
+## Business Rule Use Case
+
+* Post-Modern Institution is deploying a preservation system for the first time, and has not yet established their own Preservation Policies or Rules.  User Bob at Modern Institution has exported his institution's policies as PAR entities (Business Rules, Preservation Actions, Tools, etc), to share with other institutions.  User Alice at Post-Modern Institution has obtained a copy of this set as json files.
+
+See examples:
+
+* User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system using its PAR API. Each PAR entry (i.e. each Business Rule and Preservation Action) is stored in her installation as JSON files on disk. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab.
+
+For an example of what the GUI in Archivematica might look like, see the image below:
+
 
 ***
+
 
 ## More use case drafts
 
