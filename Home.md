@@ -58,6 +58,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 * Post-Modern Institution is deploying a preservation system for the first time, and has not yet established their own Preservation Policies or Rules.  User Bob at Modern Institution has exported his institution's policies as PAR entities (Business Rules, Preservation Actions, Tools, etc), to share with other institutions.  User Alice at Post-Modern Institution has obtained a copy of this set as json files.
 
 See examples:
+https://github.com/artefactual-labs/rdss-par/blob/business-rule-use-case-1/examples/business-rules/use-ebucore-video.json
 
 * User Alice at Post-Modern Institution imports this newly published information into her Archivematica preservation system using its PAR API. Each PAR entry (i.e. each Business Rule and Preservation Action) is stored in her installation as JSON files on disk. She does not have to read it in JSON or even PAR schema format or have any knowledge about how Bob's system works but instead reviews it in a PAR Form that appears under Archivematica's Preservation Planning tab.
 
