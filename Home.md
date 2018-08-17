@@ -35,7 +35,7 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 [[https://raw.githubusercontent.com/artefactual-labs/rdss-par/master/wireframes/PreservationAction.png]]
 
-* Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Metadata Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping, without affecting any existing FPR Commands or FPR Rules.
+* Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Metadata Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping, without affecting any existing FPR Commands or FPR Rules. The new FPR Rules and Command are linked to the PAR Preservation Action. 
 
 | PAR preservation-action | Archivematica FPR command | Note |
 | ------------- | ------------- | -------------|
@@ -66,9 +66,7 @@ For an example of what the GUI in Archivematica might look like, see the image b
 
 [[https://raw.githubusercontent.com/artefactual-labs/rdss-par/master/wireframes/BusinessRule.png]]
 
-* Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies.  
-
-Converting this preservation action to her FPR did not affect any of those (e.g. disable existing rules). This is done instead using a PAR Business Rule.
+* Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies.  She selects the 'Convert to FPR' option and any FPR Rules that apply to the same purpose and format (characterize and quicktime movie) are disabled, other than FPR Rules that are linked to a PAR preservation action listed in the Business Rule.
 
 ***
 
