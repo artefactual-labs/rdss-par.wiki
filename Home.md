@@ -71,31 +71,30 @@ For an example of what the GUI in Archivematica might look like, see the image b
 ***
 Business Rules Use Case implementation steps
 
-1) when converting a preservation action to an fpr command and rule - do not disable the new fpr rule being created. Do not display an 'enable rule' button.  This reverts the work you did to satisfy task #5 from my earlier email I believe.
+1.  when converting a preservation action to an fpr command and rule - do not disable the new fpr rule being created. Do not display an 'enable rule' button.  
 
-2) add an API endpoint (api/beta/par/business_rules/)  that accepts PAR Business Rules json.  An example is at https://github.com/artefactual-labs/rdss-par/blob/business-rule-use-case-1/examples/business-rules/use-ebucore-video.json 
+2. when saving preservation actions to disk, name them after the guid property of the id section.  For example, given this snippet of a preservation action:
+`"id": {
+    "guid": "1caa0cde-e345-44ac-8d83-51afaa7427b6",
+    "namespace": "http://www.parcore.org/preservation-actions",
+    "name": "MediaInfo3"
+` 
+The preservation action should be saved as 1caa0cde-e345-44ac-8d83-51afaa7427b6.json or 1caa0cde-e345-44ac-8d83-51afaa7427b6.CONVERTED.json, if it has been converted to FPR already.
 
-3) Save the json to a directory like 'imported_business_rules', in the same way preservation actions are saved.
+3. add an API endpoint (api/beta/par/business_rules/)  that accepts PAR Business Rules json.  An example is at https://github.com/artefactual-labs/rdss-par/blob/business-rule-use-case-1/examples/business-rules/use-ebucore-video.json 
 
-4) Add a new sub menu link in the Preservation Actions section of the UI to list Business Rules - mockup here: https://raw.githubusercontent.com/artefactual-labs/rdss-par/master/wireframes/BusinessRule.png - when the link is clicked display the list of business rules found in the imported_business_rules directory.
+4. Save the json to a directory like 'imported_business_rules', in the same way preservation actions are saved. Name the saved json file using the rules id (i.e. use the guid property in the id section.  In the linked example this is 1caa0cde-e345-44ac-8d83-51afaa7427b6).
 
-5) Add a 'convert to fpr' button beside each listed business rule. When the convert to fpr button is clicked, display the FPR Rules that will be disabled and the fpr rules that will be kept enabled.  Display two buttons,  confirm and cancel.
+5. Add a new sub menu link in the Preservation Actions section of the UI to list Business Rules - mockup here: https://raw.githubusercontent.com/artefactual-labs/rdss-par/master/wireframes/BusinessRule.png - when the link is clicked display the list of business rules found in the imported_business_rules directory.
+
+6. Add a 'convert to fpr' button beside each listed business rule. When the convert to fpr button is clicked, display the FPR Rules that will be disabled and the fpr rules that will be kept enabled.  Display two buttons,  confirm and cancel.
 
 Details on how to link a PAR Business Rule to FPR Rules:
-We tried to describe this in the wiki link, in the 3rd bit of the Business Rules Use Case.  Reproduced here:
-Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies. She selects the 'Convert to FPR' option and any FPR Rules that apply to the same purpose and format (characterize and quicktime movie) are disabled, other than FPR Rules that are linked to a PAR preservation action listed in the Business Rule.
+PAR Business Rules contain 3 pieces of information
+* one or more formats(x-fmt/384 in the example)
+* one or more preservation action types (metadata extraction in the example)
+* one or more preservation actions (mediainfo3 or 1caa0cde-e345-44ac-8d83-51afaa7427b6)
 
-If I try to translate that to what I want to see on the screen:
-Each Business Rule has listed in it one or more Preservation Actions.  In the example json linked to in #2 above, it looks like this:
-`"preservationActions": [`
-    `{`
-      `"preservationAction": {`
-        `"guid": "1caa0cde-e345-44ac-8d83-51afaa7427b6",`
-        `"name": "MediaInfo3",`
-        `"namespace": "http://www.parcore.org/preservation-actions"`
-      `},`
-      `"priority": 1`
-    `}`
 
 
 (any rules with a matching Purpose (the purpose is a property of the fprule model) and Format (another property of the fprule model, links to an FPR FormatVersion), where the command is not linked to a preservation action listed in the business rule) 
