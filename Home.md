@@ -95,9 +95,18 @@ PAR Business Rules contain 3 pieces of information
 * one or more preservation action types (metadata extraction in the example)
 * one or more preservation actions (mediainfo3 or 1caa0cde-e345-44ac-8d83-51afaa7427b6)
 
+FPR Rules have three properties:
+* Format
+* Purpose
+* Command
 
+In order to find FPR Rules that are potentially impacted by our PAR Business Rule example, we can look for FPR Rules related to format x-fmt/384 (generic mov), with the purpose 'characterization' ('characterization' is the fpr equivalent to the 'metadata extraction' preservation action type. We haven't defined a complete mapping yet, so for now, for the purposes of a proof of concept, this mapping needs to be hardcoded).
 
-(any rules with a matching Purpose (the purpose is a property of the fprule model) and Format (another property of the fprule model, links to an FPR FormatVersion), where the command is not linked to a preservation action listed in the business rule) 
+This should result in a set of 4 FPR Rules.  The 3 default rules that are enabled when Archivematica is installed, which tie to commands that run mediainfo, exiftool and ffprobe. There should also be a new 4th rule, called 'Extraction of properties for Video files using MediaInfo', assuming the Metadata Extraction Use Case above has been fully executed, and the preservation action called 'mediainfo3' has been 'converted to fpr'. 
+
+When the mediainfo3 preservation action was converted to an FPR Command and FPR Rule, Archivematica will have recorded a relationship between them.  That is, it needs to be explicit that the mediainfo3 preservation action is related to the 'Extraction of properties for Video files using MediaInfo' FPR Rule.
+
+Assuming this is true, then clicking the 'convert to fpr' button beside our example Business Rule should result in a screen that lists 3 FPR Rules to disable (the 3 default rules), and 1 FPR Rule to keep enabled (the 'Extraction of properties for Video files using MediaInfo' that is explicitly related to the preservation action defined in our business rule.
 
 
 
