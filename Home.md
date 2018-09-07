@@ -69,6 +69,40 @@ For an example of what the GUI in Archivematica might look like, see the image b
 * Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies.  She selects the 'Convert to FPR' option and any FPR Rules that apply to the same purpose and format (characterize and quicktime movie) are disabled, other than FPR Rules that are linked to a PAR preservation action listed in the Business Rule.
 
 ***
+Business Rules Use Case implementation steps
+
+1) when converting a preservation action to an fpr command and rule - do not disable the new fpr rule being created. Do not display an 'enable rule' button.  This reverts the work you did to satisfy task #5 from my earlier email I believe.
+
+2) add an API endpoint (api/beta/par/business_rules/)  that accepts PAR Business Rules json.  An example is at https://github.com/artefactual-labs/rdss-par/blob/business-rule-use-case-1/examples/business-rules/use-ebucore-video.json 
+
+3) Save the json to a directory like 'imported_business_rules', in the same way preservation actions are saved.
+
+4) Add a new sub menu link in the Preservation Actions section of the UI to list Business Rules - mockup here: https://raw.githubusercontent.com/artefactual-labs/rdss-par/master/wireframes/BusinessRule.png - when the link is clicked display the list of business rules found in the imported_business_rules directory.
+
+5) Add a 'convert to fpr' button beside each listed business rule. When the convert to fpr button is clicked, display the FPR Rules that will be disabled and the fpr rules that will be kept enabled.  Display two buttons,  confirm and cancel.
+
+Details on how to link a PAR Business Rule to FPR Rules:
+We tried to describe this in the wiki link, in the 3rd bit of the Business Rules Use Case.  Reproduced here:
+Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies. She selects the 'Convert to FPR' option and any FPR Rules that apply to the same purpose and format (characterize and quicktime movie) are disabled, other than FPR Rules that are linked to a PAR preservation action listed in the Business Rule.
+
+If I try to translate that to what I want to see on the screen:
+Each Business Rule has listed in it one or more Preservation Actions.  In the example json linked to in #2 above, it looks like this:
+`"preservationActions": [`
+    `{`
+      `"preservationAction": {`
+        `"guid": "1caa0cde-e345-44ac-8d83-51afaa7427b6",`
+        `"name": "MediaInfo3",`
+        `"namespace": "http://www.parcore.org/preservation-actions"`
+      `},`
+      `"priority": 1`
+    `}`
+
+
+(any rules with a matching Purpose (the purpose is a property of the fprule model) and Format (another property of the fprule model, links to an FPR FormatVersion), where the command is not linked to a preservation action listed in the business rule) 
+
+
+
+***
 
 
 ## More use case drafts
