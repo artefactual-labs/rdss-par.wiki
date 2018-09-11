@@ -81,3 +81,21 @@ This should result in a set of 4 FPR Rules.  The 3 default rules that are enable
 When the mediainfo3 preservation action was converted to an FPR Command and FPR Rule, Archivematica will have recorded a relationship between them.  That is, it needs to be explicit that the mediainfo3 preservation action is related to the 'Extraction of properties for Video files using MediaInfo' FPR Rule.
 
 Assuming this is true, then clicking the 'convert to fpr' button beside our example Business Rule should result in a screen that lists 3 FPR Rules to disable (the 3 default rules), and 1 FPR Rule to keep enabled (the 'Extraction of properties for Video files using MediaInfo' that is explicitly related to the preservation action defined in our business rule.
+
+
+
+***
+
+
+## More use case drafts
+
+* User A at Institution X creates a new, updated preservation action (e.g. characterize raster images) in their Preservation System Y (e.g. Preservica) using known Tool Z. They want to share this new knowledge with users at different institutions. _i.e. export from Preservica using PAR model makes it easily understandable and consumable with other users at other institutions. It is a standard-compliant description independent from any one preservation system_
+
+* User B at Institution Y is able to import the new preservation action information into their Preservation System Z (e.g. Archivematica) and read the information without it being tied to preservation system specific language. It is a standard-compliant description independent from any one preservation system. The user doesn't have to read JSON and is able to view the preservation action details in the context of the preservation system they are already familiar with (e.g. FPR for Archivematica users).
+
+* User B at Institution Y is able to implement new Preservation Action in their live preservation system (e.g. updated Command and Rule in Archivematica FPR for an existing Tool).
+
+* Institution X develops new characterization method for an existing file format which previously had no associated tools. Archivematica sys admin creates a new tool and associated command and rules via FPR's PAR API.
+
+
+
