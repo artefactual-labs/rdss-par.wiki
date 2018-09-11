@@ -11,22 +11,6 @@ For an example of what this export might look like, see this PAR preservation-ac
 
 * Alice decides that this new capability is something she wants to implement so she selects the 'Convert to FPR' option to enter it as an active 'Metadata Extraction' Rule and Command in her FPR instance for the MediaInfo tool running in her Archivematica instance. At this point the PAR information is entered into the FPR database using the following mapping, without affecting any existing FPR Commands or FPR Rules. The new FPR Rules and Command are linked to the PAR Preservation Action. 
 
-| PAR preservation-action | Archivematica FPR command | Note |
-| ------------- | ------------- | -------------|
-| id.guid | command->id ||
-| description | command->description ||
-| type.label | need a lookup table to map PAR type.label to FPR command->command_usage enumeration | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L356-L365 |
-| tool.toolName | find uuid of existing FPTool using tool.toolName plus too.toolVersion} | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L344 |
-| tool.toolVersion |  ||
-| example | command->command | user will need to edit this to make it actually work https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L346 |
-|  | command->script_type | user will need to select from a drop down matching this: https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L347-L353|
-
-| PAR preservation-action | Archivematica FPR Rule | Note |
-| ------------- | ------------- | ------------- |
-| id.guid | fprule->command | |
-| type.label | need a lookup table to map PAR type.label to fprule->purpose | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L302 |
-| constraints.allowedFormats.id.name | fprule->format | |
-
 ## Business Rule Use Case
 
 * Post-Modern Institution is deploying a preservation system for the first time, and has not yet established their own Preservation Policies or Rules.  User Bob at Modern Institution has exported his institution's policies as PAR entities (Business Rules, Preservation Actions, Tools, etc), to share with other institutions.  User Alice at Post-Modern Institution has obtained a copy of this set as json files.
@@ -43,6 +27,26 @@ For an example of what the GUI in Archivematica might look like, see the image b
 * Alice discovers she has existing FPR rules for characterizing Quicktime videos in her Archivematica instance, that do not output EBUCore XML. She decides to apply this new PAR Business Rule, which requires disabling any existing FPR Rules that do not output EBUCore XML when characterizing quicktime movies.  She selects the 'Convert to FPR' option and any FPR Rules that apply to the same purpose and format (characterize and quicktime movie) are disabled, other than FPR Rules that are linked to a PAR preservation action listed in the Business Rule.
 
 ***
+# Implementation Notes
+
+### Extract Metadata Use Case implementation details
+
+
+| PAR preservation-action | Archivematica FPR command | Note |
+| ------------- | ------------- | -------------|
+| id.guid | command->id ||
+| description | command->description ||
+| type.label | need a lookup table to map PAR type.label to FPR command->command_usage enumeration | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L356-L365 |
+| tool.toolName | find uuid of existing FPTool using tool.toolName plus too.toolVersion} | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L344 |
+| tool.toolVersion |  ||
+| example | command->command | user will need to edit this to make it actually work https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L346 |
+|  | command->script_type | user will need to select from a drop down matching this: https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L347-L353|
+
+| PAR preservation-action | Archivematica FPR Rule | Note |
+| ------------- | ------------- | ------------- |
+| id.guid | fprule->command | |
+| type.label | need a lookup table to map PAR type.label to fprule->purpose | https://github.com/artefactual/archivematica-fpr-admin/blob/qa/1.x/fpr/models.py#L302 |
+| constraints.allowedFormats.id.name | fprule->format | |
 ### Business Rules Use Case implementation steps
 
 1.  when converting a preservation action to an fpr command and rule - do not disable the new fpr rule being created. Do not display an 'enable rule' button.  
